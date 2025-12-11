@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 98vw;
+    height: 100vh;
+    background-image: url(https://ubuntuhandbook.org/wp-content/uploads/2021/07/M-Maggs-pixabay.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* overflow: hidden; */
+}
+.card {
+    width: 90%;
+    max-width: 450px;
+    /* background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 5%, rgba(75, 116, 159, 1) 27%, rgba(16, 55, 131, 1) 100%); */
+    box-shadow: 0px 0px 10px #020024 ;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;  
+    color: white;
+}
+#search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+}
+#searchInp{
+    border: 0;
+    outline: 0;
+    border-radius: 30px;
+    background-color: #ebfffc;
+    padding: 10px 25px;
+    height: 60px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+}
+#search button{
+    border: 0;
+    outline: 0;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    background-color: #ebfffc;
+    border-radius: 50%;
+}
+#search button img{
+    width: 16px;
+    color: #020024;
+}
+.weatherIcon{
+    width: 170px;
+    margin-top: 30px;
+}
+#weather h1{
+    font-size: 80px;
+    font-weight: 500;
+}
+#weather h2{
+    font-size: 45px;
+    font-weight: 500;
+    margin-top: -10px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 50px;
+
+}
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+.col img{
+    width: 40px;
+    margin-right: 10px;
+}
+.humidity,.wind{
+    font-size: 24px;
+}
+#weather{
+    display: none;
+}
